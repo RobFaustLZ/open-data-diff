@@ -1,0 +1,12 @@
+{
+  "name": "open-data-diff-mysql-plugin",
+  "version": "1.0.0",
+  "description": "MySQL database driver plugin for Open Data Diff",
+  "main": "index.js",
+  "databaseDriver": "mysql",
+  "author": "Open Data Diff Team",
+  "keywords": ["database", "mysql", "open-data-diff", "plugin"],
+  "dependencies": {
+    "mysql2": "^3.6.5"
+  }
+}
